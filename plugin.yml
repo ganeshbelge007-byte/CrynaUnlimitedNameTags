@@ -1,0 +1,16 @@
+name: CrynaUnlimitedTags
+version: 2.0.4
+main: com.cryna.unlimitedtags.CrynaUnlimitedTags
+api-version: '1.21'
+folia-supported: false
+author: Cryna
+description: Configurable player nametags with permission-based groups.
+commands:
+  cut:
+    description: CrynaUnlimitedTags management command
+    usage: /cut <reload|set|clear|hide|show>
+permissions:
+  cut.admin:
+    default: op
+  cut.use:
+    default: true

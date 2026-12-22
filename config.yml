@@ -1,0 +1,42 @@
+# CrynaUnlimitedTags 2.0.4
+# Group priority: the first matching group in this file is used.
+update-interval-ticks: 40
+default:
+  prefix: "<gray>"
+  suffix: ""
+  enabled: true
+
+# Permission-based groups. Use MiniMessage-style color tags in prefix/suffix.
+groups:
+  owner:
+    permission: "cut.group.owner"
+    prefix: "<gradient:#ff4d4d:#ffd166>[OWNER]</gradient> "
+    suffix: " <dark_gray>✦"
+    priority: 100
+  admin:
+    permission: "cut.group.admin"
+    prefix: "<red>[ADMIN]</red> "
+    suffix: ""
+    priority: 80
+  vip:
+    permission: "cut.group.vip"
+    prefix: "<gold>[VIP]</gold> "
+    suffix: ""
+    priority: 50
+  member:
+    permission: "cut.group.member"
+    prefix: "<green>[MEMBER]</green> "
+    suffix: ""
+    priority: 10
+
+messages:
+  prefix: "<dark_purple>[CrynaTags]</dark_purple> "
+  no-permission: "<red>You do not have permission."
+  player-only: "<red>This command can only be used by a player."
+  reloaded: "<green>Configuration reloaded."
+  usage: "<yellow>Usage: /cut <reload|set <player> <prefix> [suffix]|clear <player>|hide|show>"
+  player-not-found: "<red>Player not found."
+  tag-set: "<green>Nametag updated for <white><player></white>."
+  tag-cleared: "<green>Custom nametag cleared for <white><player></white>."
+  hidden: "<yellow>Your nametag is now hidden."
+  shown: "<green>Your nametag is now visible."
