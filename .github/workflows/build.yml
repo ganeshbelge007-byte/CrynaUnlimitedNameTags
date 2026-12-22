@@ -1,0 +1,31 @@
+
+name: Build CrynaUnlimitedTags
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+
+      - name: Build Plugin
+        run: mvn -B clean package
+
+      - name: Upload Plugin JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: CrynaUnlimitedTags-2.0.4
+          path: target/CrynaUnlimitedTags-2.0.4.jar
+          
